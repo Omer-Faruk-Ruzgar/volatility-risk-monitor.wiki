@@ -15,11 +15,11 @@
 
 | Tool | Purpose | Install |
 |------|---------|---------|
-| `FastAPI` | API framework | already in requirements.txt |
-| `Uvicorn` | Runs FastAPI locally | already in requirements.txt |
+| `FastAPI` | API framework | will added in requirements.txt |
+| `Uvicorn` | Runs FastAPI locally | will added in requirements.txt |
 | `Pydantic v2` | Request/response validation | comes with FastAPI |
-| `pytest` + `httpx` | Test your endpoints | already in requirements.txt |
-| `python-dotenv` | Load `.env` config | already in requirements.txt |
+| `pytest` + `httpx` | Test your endpoints | will added in requirements.txt |
+| `python-dotenv` | Load `.env` config | will added in requirements.txt |
 
 ---
 
