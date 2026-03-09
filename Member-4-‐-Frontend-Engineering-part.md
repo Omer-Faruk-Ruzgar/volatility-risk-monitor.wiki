@@ -8,3 +8,9 @@
 | | pandas (display) - Tables & data | Volatility comparison chart (EWMA vs GARCH) |
 | | | VaR / ES over time chart + breach markers |
 | | | Backtest page, portfolio selector, final polish |
+
+| frontend/ | Contains |
+|---|---|
+| app.py | Streamlit app - all pages and charts |
+| components.py | Reusable charts/UI helper function |
+| api_client.py | Calls backend endpoints with requests library |
