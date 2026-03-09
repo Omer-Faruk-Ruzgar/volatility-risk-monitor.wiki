@@ -14,10 +14,10 @@
 
 | Tool | Purpose | Install |
 |------|---------|---------|
-| `Streamlit` | Python dashboard framework | already in requirements.txt |
-| `Plotly` | Interactive charts | already in requirements.txt |
-| `requests` | Call the backend API | already in requirements.txt |
-| `pandas` | Format API data for display | already in requirements.txt |
+| `Streamlit` | Python dashboard framework | will added in requirements.txt |
+| `Plotly` | Interactive charts | will added in requirements.txt |
+| `requests` | Call the backend API | will added in requirements.txt |
+| `pandas` | Format API data for display | will added in requirements.txt |
 
 ---
 
