@@ -10,10 +10,10 @@ Read your own member page before writing any code.
 | Page | Who Should Read It |
 |------|--------------------|
 | [Setup Guide](Setup-Guide) | **Everyone — read this first** |
-| [Member 1 — Financial Modeling Lead](Member-1-Financial-Modeling-Lead) | Member 1 |
-| [Member 2 — Data Engineer](Member-2-Data-Engineer) | Member 2 |
-| [Member 3 — Backend Engineer](Member-3-Backend-Engineer) | Member 3 |
-| [Member 4 — Frontend Engineer](Member-4-Frontend-Engineer) | Member 4 |
+| [Member 1 - Financial Modeling part](Member-1-Financial-Modeling-Lead) | Member 1 |
+| [Member 2 - Data Engineering](Member-2-Data-Engineer) | Member 2 |
+| [Member 3 - Backend Engineering](Member-3-Backend-Engineer) | Member 3 |
+| [Member 4 - Frontend Engineering](Member-4-Frontend-Engineer) | Member 4 |
 | [Integration Guide](Integration-Guide) | Everyone — read in Week 4 |
 | [Weekly Rhythm & Git Rules](Weekly-Rhythm-and-Git-Rules) | Everyone |
 
